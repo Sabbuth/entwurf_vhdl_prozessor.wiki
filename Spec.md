@@ -18,35 +18,35 @@
 
 ##2. Structural Description
 ###2.1. Internal Registers
-*1. Code and Data are accessed in the same address space (“Von Neumann” Architecture). 
-*2. Four data registers 
-**1. The size of these registers is based on the general data width (according to 1.1.1). 
-**2.2. The initial value of these registers is 0x0. 
-**2.3. The registers contain operands and results from operations; there is no restriction regarding the use of registers. 
-**2.4. The content of all registers not currently used as destination of an instruction won’t change their value. 
-*3. Program Counter (PC) 
-**3.1. The size of the PC is based on the general address width (according to 1.1.2). 
-**3.2. The initial value of the PC is 0x0. 
-**3.3. After an instruction has been fetched from the code memory, PC is incremented by one and thus contains the address of the next instruction to be fetched. 
-**3.4. After the PC reaches its maximum value (2^(address width) – 1), the next value is 0x0.
+* 1. Code and Data are accessed in the same address space (“Von Neumann” Architecture). 
+* 2. Four data registers 
+** 1. The size of these registers is based on the general data width (according to 1.1.1). 
+** 2.2. The initial value of these registers is 0x0. 
+** 2.3. The registers contain operands and results from operations; there is no restriction regarding the use of registers. 
+** 2.4. The content of all registers not currently used as destination of an instruction won’t change their value. 
+* 3. Program Counter (PC) 
+** 3.1. The size of the PC is based on the general address width (according to 1.1.2). 
+** 3.2. The initial value of the PC is 0x0. 
+** 3.3. After an instruction has been fetched from the code memory, PC is incremented by one and thus contains the address of the next instruction to be fetched. 
+** 3.4. After the PC reaches its maximum value (2^(address width) – 1), the next value is 0x0.
 
-###2.2. System Reset
-*1. A low level on the reset input of the processor causes the system to go in a defined state (asynchronous reset, active low).
-*2. Data registers and PC return to their initial states (according to points 2.1.2.2 and 2.1.3.2).
-*3. The internal flags return to their initial state (according to points 3.2.4.2, 3.2.5.7, 3.2.6.3 and 3.2.7.4).
+### 2.2. System Reset
+* 1. A low level on the reset input of the processor causes the system to go in a defined state (asynchronous reset, active low).
+* 2. Data registers and PC return to their initial states (according to points 2.1.2.2 and 2.1.3.2).
+* 3. The internal flags return to their initial state (according to points 3.2.4.2, 3.2.5.7, 3.2.6.3 and 3.2.7.4).
  
 
-##3.	Instructions
-###3.1.	General Issues
-*1.	All bits of an instruction following the OpCode (size 6 bit) and the necessary parameters to the end of the instruction are ‘don’t care’.
-*2.	The instructions are distributed as follows (see point 3.3 for details):
-**2.1.	Miscellaneous Instructions (2): NOP, STOP.
-**2.2.	Arithmetic Instructions (4): ADD, ADDC, SUB, SUBC.
-**2.3.	Logical Instructions (7): NOT, AND, OR, XOR, REA, REO, REX.
-**2.4.	Shift / Rotate Instructions (7): SLL, SRL, SRA, ROL, ROLC, ROR, RORC.
-**2.5.	Memory Access Instructions (5): LDC, LDD, LDR, STD, STR.
-**2.6.	I/O Instructions (2): IN, OUT.
-**2.7.	Jump Instructions (9): JMP, JZ, JC, JN, JO, JNZ, JNC, JNN, JNO.
+## 3.	Instructions
+### 3.1.	General Issues
+* 1.	All bits of an instruction following the OpCode (size 6 bit) and the necessary parameters to the end of the instruction are ‘don’t care’.
+* 2.	The instructions are distributed as follows (see point 3.3 for details):
+** 2.1.	Miscellaneous Instructions (2): NOP, STOP.
+** 2.2.	Arithmetic Instructions (4): ADD, ADDC, SUB, SUBC.
+** 2.3.	Logical Instructions (7): NOT, AND, OR, XOR, REA, REO, REX.
+** 2.4.	Shift / Rotate Instructions (7): SLL, SRL, SRA, ROL, ROLC, ROR, RORC.
+** 2.5.	Memory Access Instructions (5): LDC, LDD, LDR, STD, STR.
+** 2.6.	I/O Instructions (2): IN, OUT.
+** 2.7.	Jump Instructions (9): JMP, JZ, JC, JN, JO, JNZ, JNC, JNN, JNO.
 
 3.2.	Internal Flags
 3.2.1.	In order to store particular results of some operations, there are 4 internal Flags: Zero, Carry, Negative and Overflow.
