@@ -7,13 +7,13 @@
 * 1. A clock input (processor is triggered on the positive clock edge).
 * 2. A reset input (asynchronous, active low).
 * 3. A data bus from memory or I/O-devices to processor, size according to 1.1.1.
-*4. A data bus from processor to memory, size according to 1.1.1.
-*5. An address bus from processor to memory, size according to 1.1.2.
-*6. A 1-Bit control signal to switch between data from memory (if ‘0’) and I/O-devices (if ‘1’).
-*7.	A 1-Bit control signal to indicate write-access to the memory (active high).
-*8.	A 1-Bit control signal to indicate access to the I/O-devices (active high).
-*9.	A 1-Bit control signal to distinguish between read- (if ‘0’) and write-access (if ‘1’) to the I/O-devices.
-*10.	A 1-Bit control signal to indicate if the addressed I/O-device is ready to send/receive data to/from the processor (active high).
+* 4. A data bus from processor to memory, size according to 1.1.1.
+* 5. An address bus from processor to memory, size according to 1.1.2.
+* 6. A 1-Bit control signal to switch between data from memory (if ‘0’) and I/O-devices (if ‘1’).
+* 7.	A 1-Bit control signal to indicate write-access to the memory (active high).
+* 8.	A 1-Bit control signal to indicate access to the I/O-devices (active high).
+* 9.	A 1-Bit control signal to distinguish between read- (if ‘0’) and write-access (if ‘1’) to the I/O-devices.
+* 10.	A 1-Bit control signal to indicate if the addressed I/O-device is ready to send/receive data to/from the processor (active high).
 
 ##2.	Structural Description
 ###2.1.	Internal Registers
