@@ -20,10 +20,10 @@
 ###2.1. Internal Registers
 * 1. Code and Data are accessed in the same address space (“Von Neumann” Architecture). 
 * 2. Four data registers 
-** 1. The size of these registers is based on the general data width (according to 1.1.1). 
-** 2.2. The initial value of these registers is 0x0. 
-** 2.3. The registers contain operands and results from operations; there is no restriction regarding the use of registers. 
-** 2.4. The content of all registers not currently used as destination of an instruction won’t change their value. 
+* * 1. The size of these registers is based on the general data width (according to 1.1.1). 
+* * 2.2. The initial value of these registers is 0x0. 
+* * 2.3. The registers contain operands and results from operations; there is no restriction regarding the use of registers. 
+* * 2.4. The content of all registers not currently used as destination of an instruction won’t change their value. 
 * 3. Program Counter (PC) 
 ** 3.1. The size of the PC is based on the general address width (according to 1.1.2). 
 ** 3.2. The initial value of the PC is 0x0. 
